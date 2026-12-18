@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">chuckie&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 95, Total Commits  (last year) : 831, Total PRs: 29, Total Issues: 48, Contributed to (last year): 17</desc>
+        <desc id="descId">Total Stars Earned: 96, Total Commits  (last year) : 831, Total PRs: 30, Total Issues: 48, Contributed to (last year): 18</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 114.67167486587894;
+        stroke-dashoffset: 113.89514024227057;
       }
     }
   
@@ -158,7 +158,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >95</text>
+      >96</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -188,7 +188,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >29</text>
+      >30</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -218,7 +218,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >17</text>
+      >18</text>
     </g>
   </g>
     </svg>
